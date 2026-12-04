@@ -34,3 +34,12 @@ Zvanična dokumentacija:
 ## Izmene
 
 `assets/style.css` sadrži dizajn, boje i responsive raspored; `assets/site.js` upravlja mobilnim menijem, plejerom i galerijom. HTML fajlovi su samostalne stranice sa relativnim linkovima. Video fajlovi su originalni MP4, a od slika su napravljene optimizovane WebP verzije bez menjanja sadržaja. Sajt koristi sistemske fontove (Poppins/Nunito ako su lokalno dostupni), da ne bi zavisio od eksternih servisa. Nema izmišljenih Play Store linkova; dodaj ih kada igre postanu javne.
+
+## Voodoo / Meta app-ads.txt
+
+- `app-ads.txt` je u korenu repozitorijuma, pored `index.html`. Sadrži Facebook RESELLER unos prema dostavljenom Voodoo uputstvu i BVS Games Business portfolio ID-u.
+- Za GitHub korisnika `vuckovic95`, repozitorijum glavnog sajta treba da se zove `vuckovic95.github.io` i Pages treba da objavljuje njegov koren. Ako sajt koristi poseban domen, fajl mora biti dostupan u korenu tog domena.
+- Nakon Commit i Push, proveri `https://vuckovic95.github.io/app-ads.txt` u browseru. Mora da vrati tekst, ne 404 ili HTML stranicu. Ako je sajt na project-site putanji, samo dodavanje fajla u taj repozitorijum ne garantuje dostupnost na korenu domena.
+- U Google Play Console-u za obe igre koristi odgovarajući javni developerski website na istom domenu.
+- Zadrži sve postojeće važeće redove drugih oglasnih mreža ako si ih u međuvremenu dodao na objavljenom sajtu; ne dupliraj Facebook unos. Ne dodaj SDK ključeve ili tokene u javni repozitorijum.
+- Nisu menjani Unity projekti, SDK konfiguracija, HTML, CSS, JS, ni pravni tekstovi.
