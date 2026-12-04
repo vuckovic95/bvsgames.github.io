@@ -1,0 +1,8 @@
+'use strict';
+const toggle=document.querySelector('.nav-toggle'), nav=document.querySelector('.nav-links');
+if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');}});}
+const video=document.querySelector('#game-video');
+if(video){document.querySelectorAll('.clip').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.clip').forEach(b=>b.setAttribute('aria-pressed','false'));button.setAttribute('aria-pressed','true');video.pause();video.src=button.dataset.video;video.poster=button.dataset.poster;video.load();document.querySelector('#clip-title').textContent=button.dataset.title;video.play().catch(()=>{});}));}
+const dialog=document.querySelector('#lightbox');
+if(dialog){let last;document.querySelectorAll('[data-gallery]').forEach(b=>b.addEventListener('click',()=>{last=b;const i=dialog.querySelector('img');i.src=b.dataset.gallery;i.alt=b.dataset.caption;dialog.querySelector('p').textContent=b.dataset.caption;dialog.showModal();}));dialog.querySelector('button').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>last?.focus());}
+const copy=document.querySelector('#copy-email');if(copy){copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(copy.dataset.email);copy.textContent='Copied!';setTimeout(()=>copy.textContent='Copy email',2000);}catch{copy.textContent='Select and copy the email';}});}
